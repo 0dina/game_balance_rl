@@ -1,0 +1,53 @@
+# ===============================
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ===============================
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+
+# ===============================
+# Jupyter
+.ipynb_checkpoints/
+
+# ===============================
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ===============================
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# ===============================
+# Logs
+*.log
+
+# ===============================
+# Model / Training Artifacts
+*.zip
+*.pt
+*.pth
+*.ckpt
+
+
+ppo_turn_battle.zip
+
+# ===============================
+# Generated figures / outputs
+Figure_*.png
+outputs/
+results/
+
+# ===============================
+# Temporary / cache
+.cache/
