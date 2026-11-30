@@ -3,6 +3,29 @@
 
 ---
 
+## Repository status and navigation | 저장소 구성
+
+| Location | Purpose |
+| --- | --- |
+| [agents/train_ppo.py](agents/train_ppo.py) | PPO reference-player training |
+| [agents/rule_based_agent.py](agents/rule_based_agent.py) | Rule-based comparison agent |
+| [experiments/balance_sweep.py](experiments/balance_sweep.py) | Enemy HP/damage sweep |
+| [evaluation/](evaluation/) | Agent loading and evaluation metrics |
+| [analysis/plot_balance.py](analysis/plot_balance.py) | Balance heatmap |
+| [detection/state_detector.py](detection/state_detector.py) | State-observation simulation |
+
+**Current reproduction gap:** the scripts import `env.turn_battle_env.TurnBattleEnv`, but that environment module is not included in this repository. The trained `ppo_turn_battle.zip` checkpoint is also not tracked. The experiment description below records the project design; a complete rerun requires restoring the original environment implementation.
+
+현재 저장소에는 전투 환경 모듈이 빠져 있습니다. 환경을 복원한 뒤, 저장소 루트에서 다음 순서로 실행합니다.
+
+```sh
+python -m pip install -r requirements.txt
+python -m agents.train_ppo
+python -m experiments.balance_sweep
+```
+
+`env/`는 소스 모듈 경로로 사용할 수 있도록 Git 제외 규칙에서 제거했습니다. 가상환경은 `.venv/`를 사용하세요.
+
 ## Overview | 개요
 This project implements a reinforcement learning–based framework for
 automatically evaluating game balance in a turn-based battle environment.
