@@ -8,8 +8,6 @@ __pycache__/
 # Virtual Environment
 .venv/
 venv/
-env/
-ENV/
 
 # ===============================
 # Jupyter
@@ -51,3 +49,11 @@ results/
 # ===============================
 # Temporary / cache
 .cache/
+
+# Local files and generated artifacts
+.env
+.env.*
+!.env.example
+/.venv*/
+/venv/
+.pytest_cache/
